@@ -1,0 +1,80 @@
+body {
+  font-family: Georgia, serif;
+  background: #fdfcf9;
+  padding: 40px;
+  transition: all 0.25s ease;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 150px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #6b705c;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+button:hover {
+  background: #5a5f4a;
+}
+
+.muted {
+  color: #777;
+  font-style: italic;
+  text-align: center;
+}
+
+footer {
+  margin-top: 60px;
+  text-align: center;
+  color: #888;
+  font-size: 0.8rem;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark .card {
+  background: #2a2a2a;
+}
+
+body.dark input,
+body.dark textarea {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* FOCUS MODE */
+body.focus header,
+body.focus button {
+  display: none;
+}

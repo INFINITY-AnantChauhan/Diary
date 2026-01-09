@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Writer Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Your Writing Space</h2>
+
+<div class="card">
+  <input id="title" placeholder="Chapter title">
+  <textarea id="content" placeholder="Write your chapter..."></textarea>
+  <button onclick="submitChapter()">Submit for Review</button>
+</div>
+
+<h3>Your Chapters</h3>
+<div id="writerChapters"></div>
+
+<footer>© Diary Worlds — curated, not rushed.</footer>
+
+<script src="app.js"></script>
+<script>loadWriterChapters()</script>
+</body>
+</html>

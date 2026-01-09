@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chapter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="toggleDark()">🌙</button>
+<button onclick="toggleFocus()">📖</button>
+
+<div class="card">
+  <h2 id="chapterTitle"></h2>
+  <p class="muted" id="chapterMeta"></p>
+  <p id="chapterContent"></p>
+</div>
+
+<script src="script.js"></script>
+<script>loadChapter()</script>
+</body>
+</html>

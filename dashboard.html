@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="dashTitle"></h2>
+
+<!-- WRITER -->
+<div id="writerBox" class="card hidden">
+  <h3>Submit Chapter</h3>
+  <input id="chapterTitle" placeholder="Chapter Title">
+  <textarea id="chapterContent" placeholder="Write here..."></textarea>
+  <button onclick="submitChapter()">Submit</button>
+
+  <h4>Your Chapters</h4>
+  <div id="writerChapters"></div>
+</div>
+
+<!-- ADMIN -->
+<div id="adminBox" class="card hidden">
+  <h3>Pending Reviews</h3>
+  <div id="pendingChapters"></div>
+</div>
+
+<script src="script.js"></script>
+<script>loadDashboard()</script>
+</body>
+</html>
